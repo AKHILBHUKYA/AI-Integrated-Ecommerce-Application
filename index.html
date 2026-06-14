@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaCart AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">NovaCart AI</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#ai">AI Picks</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <button class="cart-btn">
+            Cart <span id="cart-count">0</span>
+        </button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>AI Powered Shopping Experience</h1>
+        <p>Smart recommendations. Premium products. Real-time shopping.</p>
+
+        <button class="shop-btn">Explore Products</button>
+    </div>
+</section>
+
+<section class="products-section" id="products">
+
+    <h2>Trending Products</h2>
+
+    <div class="products-container" id="products-container">
+
+    </div>
+</section>
+
+<section class="ai-section" id="ai">
+    <h2>AI Recommended Products</h2>
+
+    <div class="ai-container" id="ai-container">
+
+    </div>
+</section>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/ai.js"></script>
+
+</body>
+</html>

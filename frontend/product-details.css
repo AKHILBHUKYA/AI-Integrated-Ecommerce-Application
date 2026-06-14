@@ -1,0 +1,61 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+    font-family:'Poppins',sans-serif;
+    color:white;
+}
+
+.details-section{
+    padding:60px;
+}
+
+.details-container{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+.details-container img{
+    width:100%;
+    border-radius:20px;
+}
+
+.details-info{
+    background:rgba(255,255,255,0.05);
+
+    padding:40px;
+
+    border-radius:20px;
+
+    backdrop-filter:blur(20px);
+}
+
+.price{
+    font-size:30px;
+    margin:20px 0;
+}
+
+.details-info button{
+    margin-top:30px;
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#22c55e;
+
+    color:white;
+
+    cursor:pointer;
+}

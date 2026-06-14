@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+
+  app:
+
+    build: ./backend
+
+    ports:
+      - "8080:8080"
+
+    depends_on:
+      - oracle-db
+
+  oracle-db:
+
+    image: gvenzl/oracle-xe
+
+    ports:
+      - "1521:1521"
+
+    environment:
+      ORACLE_PASSWORD: oracle

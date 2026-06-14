@@ -1,0 +1,9 @@
+.light-mode{
+    background:white;
+    color:black;
+}
+
+.dark-mode{
+    background:#0f172a;
+    color:white;
+}

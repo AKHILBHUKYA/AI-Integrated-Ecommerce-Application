@@ -1,0 +1,16 @@
+@media(max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .products-section,
+    .ai-section {
+        padding: 40px 20px;
+    }
+}

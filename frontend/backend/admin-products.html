@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>Admin Products</title>
+
+    <link rel="stylesheet"
+          href="css/admin-products.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<section class="admin-section">
+
+    <h1>Manage Products</h1>
+
+    <div class="form-section">
+
+        <input type="text"
+               id="name"
+               placeholder="Product Name">
+
+        <input type="number"
+               id="price"
+               placeholder="Price">
+
+        <input type="text"
+               id="category"
+               placeholder="Category">
+
+        <button onclick="addProduct()">
+            Add Product
+        </button>
+
+    </div>
+
+    <div id="products-container">
+
+    </div>
+
+</section>
+
+<script src="js/admin-products.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0f172a;
+
+    color:white;
+
+    font-family:'Poppins',sans-serif;
+
+    padding:60px;
+}
+
+.form-section{
+    display:flex;
+
+    gap:15px;
+
+    margin:30px 0;
+
+    flex-wrap:wrap;
+}
+
+.form-section input{
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#1e293b;
+
+    color:white;
+}
+
+.form-section button{
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#22c55e;
+
+    color:white;
+
+    cursor:pointer;
+}
+
+.product-card{
+    background:rgba(255,255,255,0.05);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:20px;
+}
+
+.product-card button{
+    margin-top:15px;
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
+}

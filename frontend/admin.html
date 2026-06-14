@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width,
+          initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="css/admin.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2>NovaCart AI</h2>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Products</li>
+            <li>Orders</li>
+            <li>Users</li>
+            <li>Analytics</li>
+        </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Admin Dashboard</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Sales</h3>
+                <p>₹1,25,000</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Orders</h3>
+                <p>245</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Users</h3>
+                <p>120</p>
+            </div>
+
+        </div>
+
+        <div class="product-form">
+
+            <h2>Add Product</h2>
+
+            <input type="text"
+                   id="product-name"
+                   placeholder="Product Name">
+
+            <input type="number"
+                   id="product-price"
+                   placeholder="Price">
+
+            <button onclick="addProduct()">
+                Add Product
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>
